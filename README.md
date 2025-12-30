@@ -56,8 +56,8 @@
 ---
 
 ### 📫 Connect With Me
-- 💼 LinkedIn: add-your-link-here
-- 📧 Email: your-email@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/asmita-barkade-292b46239
+- 📧 Email: asmitabarkade@gmail.com
 
 ---
 
